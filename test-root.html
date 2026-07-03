@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+  <body>
+    <div id="root"></div>
+    <script>
+      console.log(document.getElementById('root'));
+      if(!document.getElementById('root')) document.body.innerHTML += "<h2>Not found</h2>";
+      else document.body.innerHTML += "<h2>Found!</h2>";
+    </script>
+  </body>
+</html>

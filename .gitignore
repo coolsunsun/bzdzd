@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.DS_Store
+*.zip
+*.rar
+
+# 原始业务资料不进入源码仓库
+/1/
+/bazhong-prototype-offline/
+
+# 本地环境与日志
+.env
+.env.*
+*.log
+npm-debug.log*
